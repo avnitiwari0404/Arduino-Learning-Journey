@@ -1,0 +1,14 @@
+int pin=A2,wait=750;
+float voltage,voltread;
+void setup() {
+  // put your setup code here, to run once:
+Serial.begin(9600);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+voltread=analogRead(pin);
+voltage = (5./1023.)*voltread;
+Serial.println(voltage);
+delay(wait);
+}
