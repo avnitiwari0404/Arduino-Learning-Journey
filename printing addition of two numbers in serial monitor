@@ -1,0 +1,21 @@
+int x=7;
+String mystring = " + ";
+int y=3;
+int z;
+String mystring2 = " = ";
+int wait = 750; 
+void setup() {
+  // put your setup code here, to run once:
+Serial.begin(9600);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+Serial.print(x);
+Serial.print(mystring);
+Serial.print(y);
+Serial.print(mystring2);
+z=x+y;
+Serial.println(z);
+delay(wait);
+}
