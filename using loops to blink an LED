@@ -1,0 +1,30 @@
+int rpin =6;
+int ypin = 9;
+int yt =500;
+int rt = 500;
+int redblink=5;
+int yellowblink=3;
+void setup() {
+  // put your setup code here, to run once:
+pinMode(rpin,OUTPUT);
+pinMode(ypin,OUTPUT);
+Serial.begin(9600);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+for(int i=1;i<=redblink;i++)
+{
+  digitalWrite(rpin,HIGH);
+  delay(rt);
+  digitalWrite(rpin,LOW);
+  delay(rt);
+}
+for (int j=1;j<=yellowblink;j++)
+{
+digitalWrite(ypin,HIGH);
+delay(yt);
+digitalWrite(ypin,LOW);
+delay(yt);
+}
+}
