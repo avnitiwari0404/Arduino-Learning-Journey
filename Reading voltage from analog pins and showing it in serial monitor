@@ -1,0 +1,17 @@
+int vread = A3;
+float voltage = 0;
+int wait=500;
+float x;
+void setup() {
+  // put your setup code here, to run once:
+pinMode(vread,INPUT);
+Serial.begin(9600);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+voltage = analogRead(vread);
+x=voltage*(5./1023.);  
+Serial.println(x);
+delay(wait);
+}
