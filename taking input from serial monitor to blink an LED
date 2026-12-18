@@ -1,0 +1,25 @@
+int led1 = 12;
+int dt = 500;
+int blink;
+void setup() {
+  // put your setup code here, to run once:
+pinMode(led1,OUTPUT);
+Serial.begin(9600);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+  Serial.println("enter the amoount of times u want the led to blink : ");
+  while (Serial.available()==0)
+  {
+
+  }
+  blink=Serial.parseInt();
+for (int i = 1;i<=blink;i++)
+{
+  digitalWrite(led1,HIGH);
+  delay(dt);
+  digitalWrite(led1,LOW);
+  delay(dt);
+}
+}
