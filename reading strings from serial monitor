@@ -1,0 +1,21 @@
+String humour = "🤣🤣";
+String msg1="Whts ur name buddy??";
+String msg2 ="haa thts ur name??";
+String name;
+void setup() {
+  // put your setup code here, to run once:
+Serial.begin(9600);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+Serial.println(msg1);
+while(Serial.available()==0)
+{
+
+}
+name = Serial.readString();
+Serial.print(msg2);;
+Serial.println(humour);
+
+}
