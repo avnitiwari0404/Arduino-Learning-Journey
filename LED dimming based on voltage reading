@@ -1,0 +1,20 @@
+int rpin = 9;
+int apin = A0;
+int dt=750;
+float v2,voltage,ledval;
+void setup() {
+  // put your setup code here, to run once:
+pinMode(rpin,OUTPUT);
+pinMode(apin,INPUT);
+Serial.begin(9600);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+v2=analogRead(apin);
+voltage=v2 * (5./1023.);
+ledval=(255./1023.)*v2;
+digitalWrite(rpin,ledval);
+Serial.println(ledval);
+delay(dt);
+}
