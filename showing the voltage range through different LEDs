@@ -1,0 +1,28 @@
+int voltpin = A0;
+int ledpin = 8;
+int dt = 750;
+float v2,voltage;
+
+void setup() {
+  // put your setup code here, to run once:
+Serial.begin(9600);
+pinMode(voltpin,INPUT);
+pinMode(ledpin,OUTPUT); 
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+v2 = analogRead(voltpin);
+voltage = v2 * (5./1023.);
+Serial.println(voltage);
+
+if(voltage>4.0)
+{
+  digitalWrite(ledpin,HIGH);
+}
+if(voltage<4.0)
+{
+  digitalWrite(ledpin,LOW);
+}
+delay(dt);
+}
