@@ -1,0 +1,61 @@
+int led = 13;
+int dit = 100;
+int dah = 500;
+int longwait=1000;
+void setup() {
+  // put your setup code here, to run once:
+pinMode(led,OUTPUT);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+digitalWrite(led,HIGH);
+delay(dit);
+digitalWrite(led,LOW);
+delay(dit);
+
+digitalWrite(led,HIGH);
+delay(dit);
+digitalWrite(led,LOW);
+delay(dit);
+
+digitalWrite(led,HIGH);
+delay(dit);
+digitalWrite(led,LOW);
+delay(dit);
+ 
+delay(dah);
+digitalWrite(led,HIGH);
+delay(dah);
+digitalWrite(led,LOW);
+delay(dah);
+
+digitalWrite(led,HIGH);
+delay(dah);
+digitalWrite(led,LOW);
+delay(dah);
+
+digitalWrite(led,HIGH);
+delay(dah);
+digitalWrite(led,LOW);
+delay(dah);
+
+digitalWrite(led,HIGH);
+delay(dit);
+digitalWrite(led,LOW);
+delay(dit);
+
+digitalWrite(led,HIGH);
+delay(dit);
+digitalWrite(led,LOW);
+delay(dit);
+
+digitalWrite(led,HIGH);
+delay(dit);
+digitalWrite(led,LOW);
+delay(dit);
+
+delay(longwait);
+
+
+}
